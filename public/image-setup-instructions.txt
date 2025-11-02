@@ -1,0 +1,41 @@
+HOW TO ADD YOUR FRUIT BOX IMAGE
+==================================
+
+STEP 1: Copy your fruit box image to this public folder
+   Location: JoysTreatProject/public/fruit-box.jpg
+
+STEP 2: Name the file exactly: "fruit-box.jpg"
+   - OR if you use a different name, update the imageSrc prop in:
+     * src/components/Hero.jsx (line 111)
+     * src/components/Gallery.jsx (line 87)
+
+RECOMMENDED IMAGE SPECS:
+- Format: JPG, JPEG, PNG, or WebP
+- Size: 800x800px or larger (square works best)
+- Weight: Keep under 500KB for fast loading
+
+SUPPORTED IMAGE FORMATS:
+✓ .jpg
+✓ .jpeg
+✓ .png
+✓ .webp
+
+CURRENT SETUP:
+The website looks for: /fruit-box.jpg
+This means the image should be at: public/fruit-box.jpg
+
+WHERE THE IMAGE WILL APPEAR:
+✓ Hero section (home page top)
+✓ Gallery section (home page, under "Our Signature Fruit Box")
+
+IF YOU USE A DIFFERENT FILE NAME:
+Update the imageSrc prop in these files:
+1. src/components/Hero.jsx - line 111
+2. src/components/Gallery.jsx - line 87
+
+Change from: imageSrc="/fruit-box.jpg"
+Change to:   imageSrc="/your-image-name.jpg"
+
+
+
+
